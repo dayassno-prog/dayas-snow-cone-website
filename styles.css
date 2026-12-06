@@ -1,0 +1,185 @@
+/* Daya's Snow Cone — shared stylesheet. Mobile-first, red and white, no frameworks. */
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.55;
+  color: #222;
+  background: #fff;
+}
+
+img { max-width: 100%; height: auto; display: block; }
+
+a { color: #c8102e; }
+
+/* Header: dark bar so the logo (color cup swirl on black) reads correctly. */
+.site-header {
+  background: #111;
+  color: #fff;
+  padding: 12px 16px;
+}
+
+.site-header .brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.site-header .brand img {
+  height: 64px;
+  width: auto;
+}
+
+.site-header .brand .name {
+  font-size: 22px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.site-header .brand .tagline {
+  font-size: 14px;
+  color: #ffd9de;
+}
+
+.site-nav {
+  background: #c8102e;
+}
+
+.site-nav ul {
+  list-style: none;
+  margin: 0 auto;
+  padding: 0 8px;
+  max-width: 760px;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.site-nav a {
+  display: block;
+  padding: 12px 10px;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 15px;
+}
+
+.site-nav a:hover,
+.site-nav a:focus { background: #a00d25; }
+
+.site-nav a[aria-current="page"] { text-decoration: underline; }
+
+main {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 16px 16px 32px;
+}
+
+h1 { font-size: 28px; line-height: 1.2; margin: 8px 0 12px; }
+h2 { font-size: 22px; margin: 28px 0 8px; color: #c8102e; }
+h3 { font-size: 18px; margin: 20px 0 6px; }
+
+p { margin: 0 0 12px; }
+
+/* Hero */
+.hero { margin: 0 -16px 20px; }
+.hero img { width: 100%; }
+.hero-text {
+  background: #c8102e;
+  color: #fff;
+  padding: 20px 16px 24px;
+  margin: 0;
+}
+.hero-text h1 { margin: 0 0 8px; color: #fff; }
+.hero-text p { margin: 0 0 16px; }
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  padding: 12px 20px;
+  margin: 4px 8px 4px 0;
+  border-radius: 6px;
+  font-weight: 800;
+  font-size: 17px;
+  text-decoration: none;
+  text-align: center;
+}
+.btn-red { background: #c8102e; color: #fff; }
+.btn-red:hover, .btn-red:focus { background: #a00d25; color: #fff; }
+.btn-white {
+  background: #fff;
+  color: #c8102e;
+  border: 2px solid #fff;
+}
+.btn-white:hover, .btn-white:focus { background: #ffe9ec; color: #a00d25; }
+.btn-dark { background: #111; color: #fff; }
+.btn-dark:hover, .btn-dark:focus { background: #333; color: #fff; }
+.btn-big { display: block; width: 100%; padding: 16px 20px; font-size: 19px; }
+
+/* Menu price rows */
+.menu-group { margin-bottom: 24px; }
+.menu-group h3 { border-bottom: 2px solid #c8102e; padding-bottom: 4px; }
+.price-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 6px 0;
+  border-bottom: 1px solid #eee;
+}
+.price-row .price { font-weight: 800; white-space: nowrap; }
+.note { color: #555; font-size: 15px; }
+
+/* Steps */
+.steps { padding-left: 22px; }
+.steps li { margin-bottom: 10px; }
+
+/* Callout box */
+.callout {
+  background: #fff3f4;
+  border: 2px solid #c8102e;
+  border-radius: 8px;
+  padding: 14px 16px;
+  margin: 20px 0;
+}
+.callout p { margin: 0; }
+
+/* Gallery */
+.gallery {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+.gallery figure { margin: 0; }
+.gallery figcaption { font-size: 15px; color: #555; padding-top: 6px; }
+
+/* Info cards */
+.cards { display: grid; grid-template-columns: 1fr; gap: 16px; }
+.card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 16px;
+}
+.card h3 { margin-top: 0; }
+
+/* Footer */
+.site-footer {
+  background: #111;
+  color: #fff;
+  padding: 24px 16px 32px;
+}
+.site-footer .inner { max-width: 760px; margin: 0 auto; }
+.site-footer h2 { color: #fff; font-size: 18px; margin: 0 0 8px; }
+.site-footer p, .site-footer li { color: #ddd; }
+.site-footer a { color: #fff; }
+.hours { list-style: none; padding: 0; margin: 0 0 16px; }
+.hours li { padding: 2px 0; }
+
+@media (min-width: 560px) {
+  .gallery { grid-template-columns: 1fr 1fr; }
+  .cards { grid-template-columns: 1fr 1fr; }
+  h1 { font-size: 34px; }
+}
