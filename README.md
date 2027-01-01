@@ -91,3 +91,8 @@ deployed, no account was created, and DNS was not changed.
    App and Square Pay Now buttons, and fix the live site's old prices
    ($5/$6/$7/$8 shave ice, open until 10:30 PM) by replacing them with
    this new site.
+
+
+## Change log
+
+- Jan 1, 2027: Square "Pay Now" button removed from Home and Order Online (Daniel approved). Online orders go through Cash App only.
